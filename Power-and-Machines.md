@@ -1,4 +1,4 @@
-For **Industrial Revolution: Reborn 0.8.5**. [Back to Home](/KowboyKreations/industrial-revolution-reborn-issues/wiki)
+For **Industrial Revolution: Reborn 0.9.0**. [Back to Home](/KowboyKreations/industrial-revolution-reborn-issues/wiki)
 
 ## Steam first
 
@@ -36,3 +36,24 @@ Every 10 seconds of work, **1,000 mB crude oil** makes **450 diesel, 250 feedsto
 - **Drill heads:** Iron can mine up through diamond. Diamond adds tungsten. Tungsten runs eligible jobs at twice the speed, not twice the yield.
 
 For the ceramic press die and gas fitting, see [Ores and Recipes](/KowboyKreations/industrial-revolution-reborn-issues/wiki/Ores-and-Recipes).
+
+## Copper power controls and storage
+
+| Device | Installation and behavior |
+| --- | --- |
+| Copper Battery Gauge | Place rear against battery; reads charge without drawing or passing power. Warning is redstone at 25% or lower and clears at 30%; no battery means no signal. Right-click for charge. |
+| Copper Line Meter | Place inline between copper conduits; facing display, amber measures power traveling left and teal traveling right. Right-click exact rates. It measures flow, not battery charge. |
+| Copper Power Relay | Connect opposite copper ports. Green means the line is connected, not guaranteed powered. Redstone disconnects it. |
+| Copper Backup Transfer Switch | Main input left, backup right, load rear. Teal main, amber backup, red neither. Keep supply lines separate; never bridge them around switch. |
+| Copper Load Timer | Inline opposite sides; redstone cuts power. After signal clears, reconnect after a delay. Sneak-right-click with an empty hand to cycle 5/15/30 sec. |
+| Copper Power Diode | Place arrow from supply toward load; no power consumed; blocks reverse power. Point toward battery to stop reserve power backfeeding the charging branch. |
+| Copper Power Selector | Supply rear, branches left/right. Amber left default; redstone selects teal right. Useful for priority loads. |
+| Lithium Reserve Battery | 48,000 copper power units. Assembly Bench: craft four Lithium Reserve Cells and upgrade a Copper Battery; existing gauges and switches work. |
+
+The exact recipes are in [0.9.0 Recipe Reference](/KowboyKreations/industrial-revolution-reborn-issues/wiki/0.9.0-Recipe-Reference). Build lithium cells from Lithium Salt, Copper Plates and Mica Sheets; the circuit uses two Mica Sheets, Copper Wire and Redstone Dust. See [Ores and Recipes](/KowboyKreations/industrial-revolution-reborn-issues/wiki/Ores-and-Recipes) for processing. A typical backup line uses Main → transfer switch LEFT; Reserve Battery → RIGHT; machine → REAR. Use a diode on the charging side if needed. Gauge warning → relay or load timer allows noncritical loads to shed automatically, rather than draining the battery.
+
+## Troubleshooting a stopped machine
+
+Check the correct power network: steam drives shafts; copper conduits are electrical; nuclear conduits are a distinct network. Redstone may deliberately stop a device. Check orientation, compatible fluid in correct input, available output capacity, fuel, and correct machine tier. Read the terminal's copper or nuclear screen for totals, missing ingredients, and live network status.
+
+Next: [Factory Automation and Monitoring](/KowboyKreations/industrial-revolution-reborn-issues/wiki/Factory-Automation-and-Monitoring) and [Nuclear Power and Radiation](/KowboyKreations/industrial-revolution-reborn-issues/wiki/Nuclear-Power-and-Radiation).

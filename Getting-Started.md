@@ -1,4 +1,4 @@
-For **Industrial Revolution: Reborn 0.8.5**. [Back to Home](/KowboyKreations/industrial-revolution-reborn-issues/wiki)
+For **Industrial Revolution: Reborn 0.9.0**. [Back to Home](/KowboyKreations/industrial-revolution-reborn-issues/wiki)
 
 ## Your first tools
 
@@ -37,3 +37,16 @@ This is also called the **Mid-Tier Workstation** in the guide. Build it at the P
 | Copper Plate | Copper Gear | Copper Plate |
 
 After that, start your first steam line in [Power and Machines](/KowboyKreations/industrial-revolution-reborn-issues/wiki/Power-and-Machines), or check [Ores and Recipes](/KowboyKreations/industrial-revolution-reborn-issues/wiki/Ores-and-Recipes) for mining tiers.
+
+## Iron earlier in the game (0.9.0)
+
+The **Primitive Kiln is only for firing clay and molds**, not melting iron. You do not need the Copper Furnace to get your first Iron Ingot or Iron Tool Head.
+
+1. Mine Iron Ore with a suitable pickaxe, keeping the ore block. You can crush it for Raw Iron. Load one Raw Iron or Iron Ore block, Coal/Charcoal, and an **Ingot Mold** in the Primitive Furnace. Nine Iron Dust can also cast one ingot.
+2. For an iron pickaxe, axe, shovel, hoe, sword, spear or smithing hammer, use that tool's corresponding mold in the Primitive Furnace. Copper heads use the same assembly principle with their copper material.
+3. In the Primitive Workstation, put the cast head above Cordage above a Stick in the center column. Iron tool assembly also works in the Copper Workstation.
+4. Make a Copper Gear by arranging four Copper Ingots around a Stone Gear. To learn starter recipes, pick up a Small Stone, a Stick/Stone Blade and a Copper Ingot as you progress. Make the Copper Workstation using the pattern above.
+5. **Copper Furnace Core**: at the Copper Workstation, put Copper Rods in four corners, Copper Plates at four edge centers and a Copper Gear in the center. Surround the Core with eight Copper Plates at that same workstation for a **Copper Furnace (Mid-Tier Furnace)**. It casts copper, iron and gold with matching molds.
+6. **Industrial Assembly Bench**: at the Copper Workstation, put Iron Plates in corners, Iron Rods on the edges, and a Copper Furnace Core in the center. This opens precision parts and late-game recipes.
+
+**Stuck?** Check the station name, fuel, matching mold, material amounts, and empty output slot. Pick up the required discoveries so the recipe book unlocks; use the exact patterns if learned recipes aren't immediately shown. Use fired molds to avoid losing a mold every cast.
